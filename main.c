@@ -12,6 +12,5 @@ int main(){
       } else {
         printf("OBESE");
       }
-  }
   return 0;
 }
