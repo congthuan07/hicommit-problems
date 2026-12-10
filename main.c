@@ -1,7 +1,8 @@
 #include <stdio.h>
 int main() {
   double d, tien;
-  scanf(d<=1){
+  scanf("%lf", &d);
+  if (d<=1){
     tien = d * 15000;
   }
   else if (d<=5){
