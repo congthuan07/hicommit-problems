@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main(){
   long long k, tien = 0;
-  scantf("%lld", &k);
+  scanf ("%lld", &k);
   if (k <= 50){
     tien = k * 1678;
   }
