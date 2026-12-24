@@ -5,9 +5,9 @@ int main() {
   scanf("%d%d", &m, &n);
   while(i <= m){
     printf("*");
-    j+1;
+    j++;
   }
   printf("\n");
-  i+1;
+  i++;
   return 0;
 }
