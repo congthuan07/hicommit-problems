@@ -5,7 +5,7 @@ int main() {
   int i = 1;
   scanf("%d", &n);
   while(i <= n){
-    scanf("%d", %x);
+    scanf("%d", &x);
     if (x > 0){
       duong++;
     } else if (x < 0){
@@ -15,6 +15,6 @@ int main() {
     }
     i++;
   }
-  printf("%d%d%d", duon, am, khong);
+  printf("%d%d%d", duong, am, khong);
   return 0;
 }
