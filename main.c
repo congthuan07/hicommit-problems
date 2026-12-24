@@ -10,7 +10,7 @@ int main() {
     if(n % 1 == 0){
       kt = 0;
    }
-    i +1;
+    i++;
   }
   if(kt == 1){
     printf("YES");
