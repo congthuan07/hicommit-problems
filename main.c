@@ -7,7 +7,7 @@ int main() {
     printf("*");
     j+1;
   }
-  ptintf("\n");
+  printf("\n");
   i+1;
   return 0;
 }
