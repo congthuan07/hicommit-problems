@@ -4,10 +4,13 @@ int main() {
   int i = 1, j;
   scanf("%d%d", &m, &n);
   while(i <= m){
-    printf("*");
+    j = 1;
+    while(j <= n){
+      printf("*");
     j++;
+    }
+    printf("\n");
+    i++;
   }
-  printf("\n");
-  i++;
   return 0;
 }
