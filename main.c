@@ -7,7 +7,7 @@ int main() {
     kt = 0;
   }
   while (i < n && kt == 1){
-    if(n % 1 == 0){
+    if(n % i == 0){
       kt = 0;
    }
     i++;
