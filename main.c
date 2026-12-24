@@ -15,5 +15,6 @@ int main() {
     }
     i++;
   }
+  printf("%d%d%d", duon, am, khong);
   return 0;
 }
